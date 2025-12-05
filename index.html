@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Project</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: #f6f7fb;
+            padding: 40px;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 20px;
+            width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #6c63ff;
+            color: white;
+            border: none;
+            font-size: 17px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        button:hover {
+            background: #574cf3;
+        }
+
+        #products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            margin: 0;
+        }
+
+        .deleteBtn {
+            background: #ff4d4d;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>إضافة منتج جديد</h2>
+
+    <div class="box">
+        <input id="title" placeholder="اسم المنتج">
+        <input id="price" type="number" placeholder="السعر">
+        <input id="desc" placeholder="الوصف">
+        <button onclick="addProduct()">إضافة المنتج</button>
+    </div>
+
+    <h2>المنتجات</h2>
+    <div id="products"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
+
+
