@@ -1,88 +1,117 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <title>CRUD Project</title>
-    <style>
-        body {
-            font-family: "Segoe UI", sans-serif;
-            background: #f6f7fb;
-            padding: 40px;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Calculator</title>
+  <style>
+    body {
+      background: #e8dfd3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial;
+    }
 
-        .box {
-            background: #ffffff;
-            padding: 20px;
-            width: 400px;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-            margin-bottom: 30px;
-        }
+    .calculator {
+      background: #d6c3aa;
+      padding: 20px;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #b9a890;
+      text-align: center;
+      color: #4b3f2f;
+    }
 
-        input {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #ccc;
-            border-radius: 10px;
-            margin-bottom: 10px;
-        }
+    h1 {
+      margin-bottom: 10px;
+      font-size: 22px;
+      color: #3d3024;
+    }
 
-        button {
-            width: 100%;
-            padding: 12px;
-            background: #6c63ff;
-            color: white;
-            border: none;
-            font-size: 17px;
-            border-radius: 10px;
-            cursor: pointer;
-            margin-top: 5px;
-        }
+    h2 {
+      margin-bottom: 15px;
+      font-size: 20px;
+      color: #4b3f2f;
+    }
 
-        button:hover {
-            background: #574cf3;
-        }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #a8967a;
+      background: #f5efe6;
+      color: #3d3024;
+    }
 
-        #products {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-            gap: 20px;
-        }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #a78963;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+    }
 
-        .card {
-            background: #ffffff;
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-        }
+    button:hover {
+      background: #8a6e4a;
+    }
 
-        .card h3 {
-            margin: 0;
-        }
+    #result {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #3d3024;
+    }
 
-        .deleteBtn {
-            background: #ff4d4d;
-            margin-top: 10px;
-        }
-    </style>
+    #numbersBox {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #3d3024;
+      line-height: 1.6;
+    }
+  </style>
 </head>
-
 <body>
 
-    <h2>إضافة منتج جديد</h2>
+  <div class="calculator">
+    <h1>Welcome to the Calculator</h1>
+    <h2>Simple Calculator</h2>
 
-    <div class="box">
-        <input id="title" placeholder="اسم المنتج">
-        <input id="price" type="number" placeholder="السعر">
-        <input id="desc" placeholder="الوصف">
-        <button onclick="addProduct()">إضافة المنتج</button>
-    </div>
+    <!-- مدخلات الأرقام -->
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
 
-    <h2>المنتجات</h2>
-    <div id="products"></div>
+    <!-- اختيار العملية -->
+    <select id="operation">
+      <option value="add">Add</option>
+      <option value="sub">Subtract</option>
+      <option value="mul">Multiply</option>
+      <option value="div">Divide</option>
+    </select>
 
-<script src="main.js"></script>
+    <!-- زر الحساب -->
+    <button onclick="calculate()">Calculate</button>
+
+    <!-- مكان عرض النتيجة -->
+    <div id="result"></div>
+
+    <!-- مكان عرض أرقام printNumbers -->
+    <div id="numbersBox"></div>
+  </div>
+
+  <!-- ربط ملف الجافا سكربت -->
+  <script src="script.js"></script>
+
 </body>
 </html>
+
+
+
 
 
